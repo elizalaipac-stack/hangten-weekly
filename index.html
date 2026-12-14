@@ -27,14 +27,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument S
 .per{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.per .meta{margin:0;font-size:17px;flex:1 1 auto}
 .meta{color:var(--mute);font-size:15px;margin:0 0 4px}
 h1{font-size:clamp(32px,4.6vw,56px);line-height:1.05;margin:0;text-wrap:balance}
-.lead{font-size:clamp(19px,2vw,24px);line-height:1.3;margin:10px 0 0;max-width:60ch;font-weight:700}
-.lead b{color:var(--hot);white-space:nowrap}
-.brand{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.brand img{height:46px;width:auto;background:#fff;border-radius:4px;padding:2px 4px}
+
+
+
+
 .btn{font:inherit;font-size:15px;min-height:44px;padding:0 18px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;cursor:pointer}
 .btn:focus-visible,.tab:focus-visible,th button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.btn.ghost{background:none;color:var(--ink);margin-top:12px}
-#dlMsg{font-size:13px;color:var(--mute);min-height:1em}
+
+
 .tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:4px;position:sticky;top:0;background:var(--bg);z-index:3}
 .tab{flex:none;font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:0 18px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mute);cursor:pointer}
 .tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc);border-bottom-width:4px}
@@ -55,33 +55,33 @@ th button[data-dir]::after{content:attr(data-dir);color:var(--hot);margin-left:2
 td{overflow:visible;text-overflow:clip}td.t,th.t{text-align:left;white-space:nowrap}
 tr.tot td{font-weight:700;background:var(--soft)}
 td.g{color:var(--mute)}
-.bars{display:grid;gap:12px;margin-top:6px}
-.bar{display:grid;grid-template-columns:8em minmax(0,1fr);gap:4px 14px;align-items:center}
-.bar .lb{font-weight:700;font-size:15px}
-.bar .tr{display:grid;gap:3px}.bar .tr>div{display:flex;align-items:center;gap:8px}
-.bar i{display:block;flex:none;height:12px;background:var(--acc);min-width:2px}
-.bar i.b{background:var(--two)}
-.bar span{font-size:13px;color:var(--mute);white-space:nowrap}
-.legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin:0 0 8px}
-.legend i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;background:var(--acc)}
-.legend i.b{background:var(--two)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px 36px}
-.top10 ol{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.top10 li{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
-.top10 li b{color:var(--hot)}.top10 li small{color:var(--mute);display:block;font-size:13px}
-.top10 li em{font-style:normal;font-weight:700;white-space:nowrap}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .search{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:min(100%,320px);margin-bottom:10px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
-.shots figure{margin:0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line)}
-.shots figcaption{font-size:14px;color:var(--mute);margin-top:6px}
-.thumbs{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:24px 18px}
-.thumbs li{margin:0}.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid var(--line);background:var(--soft)}
-.thumbs .na{width:100%;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:12px;box-sizing:border-box;border:1px dashed var(--line);color:var(--mute);font-size:13px}
-.thumbs b{display:block;font-size:14px;margin-top:8px;line-height:1.35}.thumbs small{display:block;font-size:12px;color:var(--mute)}
-.shots .wide{grid-column:1/-1}.shots .tall img{max-height:620px;width:auto;max-width:100%}
-footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+
+
+
+
+
+
+
+
+
 @media(max-width:900px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:1fr}.brand{align-items:flex-start;flex-direction:row}.bar{grid-template-columns:1fr}table{font-size:13px}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:1fr}table{font-size:13px}}
 @media print{.tabs,.btn{display:none}.pane[hidden]{display:block}}
 .subs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 4px}
 .sub{font:inherit;font-size:15px;min-height:40px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);cursor:pointer}
@@ -118,7 +118,7 @@ input.ed{font:inherit;font-size:14px;width:7em;min-height:34px;padding:2px 6px;t
     <div class="editbar" id="editbar" hidden><span id="editMsg">編輯模式：轉換、轉換價值改完後，總計、轉換率、CPA、ROAS 會自動重算（Google 關鍵字請改關鍵字，廣告群組與總覽會跟著變）。</span><button class="btn sm" type="button" id="editSave">儲存</button><button class="btn ghost sm" type="button" id="editCancel" style="margin:0">取消</button></div>
   </main>
 </div></div>
-<script id="data" type="application/json">{"client":"Hang Ten","kind":"週報","period":"2026/12/07–12/13","label":"1207-1213","fb":{"sets":[{"type":"轉換","rows":[{"camp":"常態DPA","set":"F25-60_無鎖_雙12","cost":25701,"imp":128674,"clk":6256,"atc":844,"conv":87,"val":93075},{"camp":"常態DPA","set":"F25-60_無鎖_週週上新","cost":6405,"imp":21498,"clk":990,"atc":267,"conv":24,"val":33335},{"camp":"活動DPA","set":"F25-60_無鎖_雙12限搶","cost":10480.5,"imp":44987,"clk":1651,"atc":323,"conv":28,"val":30758},{"camp":"活動DPA","set":"F25-60_無鎖_周末限搶","cost":0,"imp":0,"clk":0,"atc":47,"conv":2,"val":1620}]}],"ads":[{"type":"轉換","rows":[{"camp":"常態DPA","set":"20261203-1216 雙12","cost":25701,"imp":128674,"clk":6256,"atc":844,"conv":87,"val":83075},{"camp":"常態DPA","set":"常態_週週上新","cost":6405,"imp":21498,"clk":990,"atc":263,"conv":24,"val":23335},{"camp":"活動DPA","set":"1209-1213 雙12限搶","cost":10480.5,"imp":44987,"clk":1651,"atc":327,"conv":28,"val":30758},{"camp":"活動DPA","set":"1204-1206 周末限搶","cost":0,"imp":0,"clk":0,"atc":47,"conv":2,"val":1620}]}],"age":[]},"sem":{"groups":[{"camp":"[搜尋] 品牌字","grp":"品牌字","clk":671,"imp":15622,"cost":11805.54,"conv":5,"val":24381},{"camp":"[搜尋] 品牌字","grp":"品牌+產品字","clk":183,"imp":1658,"cost":2973.64,"conv":1,"val":21052}],"keywords":[{"grp":"品牌字","kw":"Hang Ten","clk":437,"imp":3631,"cost":6070.93,"conv":4,"val":23939},{"grp":"品牌+產品字","kw":"Hang Ten 牛仔褲","clk":150,"imp":1310,"cost":2413.62,"conv":1,"val":21052},{"grp":"品牌字","kw":"hen ten","clk":115,"imp":6650,"cost":2811.05,"conv":1,"val":442},{"grp":"品牌字","kw":"han ten","clk":88,"imp":3882,"cost":1922.97,"conv":0,"val":0},{"grp":"品牌字","kw":"hangtan","clk":18,"imp":1111,"cost":864.82,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"hang ten 男 短褲","clk":13,"imp":178,"cost":305.31,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 外套","clk":9,"imp":71,"cost":80.59,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 長褲","clk":5,"imp":13,"cost":72.61,"conv":0,"val":0},{"grp":"品牌字","kw":"hang ten taiwan","clk":4,"imp":73,"cost":5.16,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 褲子","clk":3,"imp":50,"cost":52.62,"conv":0,"val":0},{"grp":"品牌字","kw":"漢 登 服飾","clk":3,"imp":5,"cost":10.73,"conv":0,"val":0},{"grp":"品牌字","kw":"hang tang","clk":2,"imp":139,"cost":95.53,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 襯衫","clk":2,"imp":4,"cost":15.83,"conv":0,"val":0},{"grp":"品牌字","kw":"hang ten 買 一 送 一","clk":2,"imp":30,"cost":17.33,"conv":0,"val":0},{"grp":"品牌字","kw":"Hang Ten 衣服","clk":1,"imp":27,"cost":6.69,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 短褲","clk":1,"imp":5,"cost":33.06,"conv":0,"val":0},{"grp":"品牌字","kw":"hengten","clk":1,"imp":18,"cost":0.33,"conv":0,"val":0},{"grp":"品牌字","kw":"hang ten 特賣","clk":0,"imp":53,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten T Shirt","clk":0,"imp":3,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten Polo衫","clk":0,"imp":8,"cost":0,"conv":0,"val":0},{"grp":"品牌字","kw":"Hang Ten Gold","clk":0,"imp":1,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten Gold","clk":0,"imp":1,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 女裝","clk":0,"imp":6,"cost":0,"conv":0,"val":0},{"grp":"品牌字","kw":"henten","clk":0,"imp":2,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 童裝","clk":0,"imp":3,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 防曬外套","clk":0,"imp":2,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"Hang Ten 男裝","clk":0,"imp":2,"cost":0,"conv":0,"val":0},{"grp":"品牌+產品字","kw":"hang ten 機能 外套","clk":0,"imp":2,"cost":0,"conv":0,"val":0}]},"criteo":{"ads":[{"camp":"網站訪客","imp":267557,"clk":1144,"cost":10952.25,"conv":21,"val":42469}]},"pmax":{"camps":[{"camp":"[最高成效] 新舊客興趣","clk":964,"imp":38089,"cost":3959.68,"conv":7,"val":21496}],"groups":[]},"line":{"rows":[{"camp":"20261203 雙12","set":"網站訪客/好友/電話/百貨","imp":96429,"clk":208,"cost":1679.76}]}}</script>
+<script id="data" type="application/json">{"client": "Hang Ten", "kind": "週報", "period": "2026/12/07–12/13", "label": "1207-1213", "fb": {"sets": [{"type": "轉換", "rows": [{"camp": "常態DPA", "set": "F25-60_無鎖_雙12", "cost": 25701, "imp": 128674, "clk": 6256, "atc": 844, "conv": 87, "val": 93075}, {"camp": "常態DPA", "set": "F25-60_無鎖_週週上新", "cost": 6405, "imp": 21498, "clk": 990, "atc": 267, "conv": 24, "val": 33335}, {"camp": "活動DPA", "set": "F25-60_無鎖_雙12限搶", "cost": 10480.5, "imp": 44987, "clk": 1651, "atc": 323, "conv": 28, "val": 30758}, {"camp": "活動DPA", "set": "F25-60_無鎖_周末限搶", "cost": 0, "imp": 0, "clk": 0, "atc": 47, "conv": 2, "val": 1620}]}]}, "sem": {"groups": [{"camp": "[搜尋] 品牌字", "grp": "品牌字", "clk": 671, "imp": 15622, "cost": 11805.54, "conv": 5, "val": 24381}, {"camp": "[搜尋] 品牌字", "grp": "品牌+產品字", "clk": 183, "imp": 1658, "cost": 2973.64, "conv": 1, "val": 21052}], "keywords": [{"grp": "品牌字", "kw": "Hang Ten", "clk": 437, "imp": 3631, "cost": 6070.93, "conv": 4, "val": 23939}, {"grp": "品牌+產品字", "kw": "Hang Ten 牛仔褲", "clk": 150, "imp": 1310, "cost": 2413.62, "conv": 1, "val": 21052}, {"grp": "品牌字", "kw": "hen ten", "clk": 115, "imp": 6650, "cost": 2811.05, "conv": 1, "val": 442}, {"grp": "品牌字", "kw": "han ten", "clk": 88, "imp": 3882, "cost": 1922.97, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hangtan", "clk": 18, "imp": 1111, "cost": 864.82, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "hang ten 男 短褲", "clk": 13, "imp": 178, "cost": 305.31, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 外套", "clk": 9, "imp": 71, "cost": 80.59, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 長褲", "clk": 5, "imp": 13, "cost": 72.61, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hang ten taiwan", "clk": 4, "imp": 73, "cost": 5.16, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 褲子", "clk": 3, "imp": 50, "cost": 52.62, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "漢 登 服飾", "clk": 3, "imp": 5, "cost": 10.73, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hang tang", "clk": 2, "imp": 139, "cost": 95.53, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 襯衫", "clk": 2, "imp": 4, "cost": 15.83, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hang ten 買 一 送 一", "clk": 2, "imp": 30, "cost": 17.33, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "Hang Ten 衣服", "clk": 1, "imp": 27, "cost": 6.69, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 短褲", "clk": 1, "imp": 5, "cost": 33.06, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hengten", "clk": 1, "imp": 18, "cost": 0.33, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "hang ten 特賣", "clk": 0, "imp": 53, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten T Shirt", "clk": 0, "imp": 3, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten Polo衫", "clk": 0, "imp": 8, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "Hang Ten Gold", "clk": 0, "imp": 1, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten Gold", "clk": 0, "imp": 1, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 女裝", "clk": 0, "imp": 6, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌字", "kw": "henten", "clk": 0, "imp": 2, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 童裝", "clk": 0, "imp": 3, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 防曬外套", "clk": 0, "imp": 2, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "Hang Ten 男裝", "clk": 0, "imp": 2, "cost": 0, "conv": 0, "val": 0}, {"grp": "品牌+產品字", "kw": "hang ten 機能 外套", "clk": 0, "imp": 2, "cost": 0, "conv": 0, "val": 0}]}, "criteo": {"ads": [{"camp": "網站訪客", "imp": 267557, "clk": 1144, "cost": 10952.25, "conv": 21, "val": 42469}]}, "pmax": {"camps": [{"camp": "[最高成效] 新舊客興趣", "clk": 964, "imp": 38089, "cost": 3959.68, "conv": 7, "val": 21496}], "groups": []}, "line": {"rows": [{"camp": "20261203 雙12", "set": "網站訪客/好友/電話/百貨", "imp": 96429, "clk": 208, "cost": 1679.76}]}}</script>
 <script id="edits" type="application/json">{}</script>
 <script>
 {
@@ -192,8 +192,6 @@ function drawTable(id){
 document.addEventListener('click',e=>{const b=e.target.closest('th button');if(!b)return;const id=b.closest('table').id,T=TB[id],k=b.dataset.k;
   if(T.sk===k){if(T.dir===-1)T.dir=1;else{T.sk=null}}else{T.sk=k;T.dir=T.lead.some(c=>c.k===k)?1:-1}drawTable(id)});
 
-const bars=(items,a,b,same=false)=>{let ma=Math.max(...items.map(x=>x[a.k]||0))||1,mb=Math.max(...items.map(x=>x[b.k]||0))||1;if(same)ma=mb=Math.max(ma,mb);
-  return `<div class="legend"><span><i></i>${a.label}</span><span><i class="b"></i>${b.label}</span></div><div class="bars">${items.map(x=>`<div class="bar"><div class="lb">${esc(x.name)}</div><div class="tr"><div><i style="width:${(x[a.k]||0)/ma*85}%"></i><span>${a.f(x[a.k])}</span></div><div><i class="b" style="width:${(x[b.k]||0)/mb*85}%"></i><span>${b.f(x[b.k])}</span></div></div></div>`).join('')}</div>`};
 
 
 const KIND=D.kind||'週報';const mon=D.period||'';
@@ -228,12 +226,7 @@ if(D.line){
 if(D.fb){
   const COLS={'互動':['cost','imp','clk','ctr','cpc','eng','er','cpe'],'流量':['cost','imp','clk','ctr','cpc'],'轉換':['cost','imp','clk','ctr','cpc','atc','buy','val','roas','cpa'],'問卷':['cost','imp','clk','ctr','cpc','lead','lcpa'],};
   const sec=(arr,t)=>arr.find(s=>s.type===t);
-  const TH=D.fb.thumbs||{};
-  const gallery=rows=>{if(!Object.keys(TH).length)return '';const seen=new Set(),items=[];
-    for(const r of rows){if(seen.has(r.set))continue;seen.add(r.set);const cs=[...new Set(rows.filter(x=>x.set===r.set).map(x=>x.camp))].join('、');
-      items.push(`<li>${TH[r.set]?`<img src="${TH[r.set]}" alt="${esc(r.set)}" loading="lazy">`:`<div class="na">目錄廣告<br>依商品動態產生，無固定素材</div>`}<b>${esc(r.set)}</b><small>${esc(cs)}</small></li>`)}
-    return `<ul class="thumbs" aria-label="廣告素材">${items.join('')}</ul>`};
-  const types=['轉換','流量','互動','問卷'].filter(t=>sec(D.fb.sets,t)||sec(D.fb.ads,t));
+  const types=['轉換','流量','互動','問卷'].filter(t=>sec(D.fb.sets,t));
   const ov=types.map(t=>({name:t+'廣告',...sum(sec(D.fb.sets,t)?.rows||[])}));
   const all=sum(D.fb.sets.flatMap(s=>s.rows));
   const ovk=['cost','imp','clk','ctr','cpc'].concat(has(ov,'atc')?['atc','buy','cpa','val','roas']:[],has(ov,'eng')?['eng']:[],has(ov,'lead')?['lead']:[]);
