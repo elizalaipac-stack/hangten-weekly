@@ -172,7 +172,7 @@ let KID=0;const KP={};
 const kpis=(ks,rowsFn,hi=[],tab=null)=>{const id='k'+(++KID);KP[id]={ks,rowsFn,hi,tab};return `<dl class="kpis" id="${id}" style="--n:${ks.length<=6?ks.length:ks.length>10?6:ks.length>8?5:4}"></dl>`};
 const totOf=(tab,rows)=>{const s=sum(rows),t=(tab&&(E.tot||{})[tab])||{};for(const k of ['conv','val'])if(t[k]!=null)s[k]=t[k];return s};
 const drawKpi=id=>{const K=KP[id],rs=K.rowsFn(),r=totOf(K.tab,rs),one=rs.length===1&&ROWID.has(rs[0])?rs[0]:null;document.getElementById(id).innerHTML=K.ks.map(k=>`<div class="kpi${K.hi.includes(k)?' hi':''}"><dt>${M[k][0]}</dt><dd>${editing&&K.tab&&EK[k]?(one?numIn(`data-rid="${esc(ROWID.get(one))}"`,EK[k],one[EK[k]]):numIn(`data-ot="${K.tab}"`,EK[k],r[EK[k]])):fmt(k,val(k,r))}</dd></div>`).join('')};
-const notes=k=>`<h2>廣告成效說明</h2><div class="note" data-nk="${k}"></div>`;
+const notes=k=>'';
 const noteText=k=>E[k]!=null?E[k]:(D[k]?.note||[]).join('\n');
 const drawNotes=()=>document.querySelectorAll('.note[data-nk]').forEach(el=>{const k=el.dataset.nk,t=noteText(k);
   el.innerHTML=editing?`<textarea data-nk="${k}" aria-label="廣告成效說明">${esc(t)}</textarea>`:(t.trim()?t.split('\n').filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join(''):'<p style="color:var(--mute)">（尚無說明）</p>')});
