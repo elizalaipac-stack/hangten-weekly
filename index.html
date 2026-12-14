@@ -137,17 +137,12 @@ const F={
 // metric definitions: label, getter(row), format
 const M={
   cost:['花費',r=>r.cost,'nt'],imp:['曝光',r=>r.imp,'int'],clk:['點擊',r=>r.clk,'int'],
-  ctr:['點閱率',r=>dv(r.clk,r.imp),'pct'],cpc:['CPC',r=>dv(r.cost,r.clk),'nt2'],cpm:['CPM',r=>dv(r.cost*1000,r.imp),'nt2'],
+  ctr:['點閱率',r=>dv(r.clk,r.imp),'pct'],cpc:['CPC',r=>dv(r.cost,r.clk),'nt2'],
   conv:['轉換',r=>r.conv,'dec'],buy:['網站購買',r=>r.conv,'dec'],cvr:['轉換率',r=>dv(r.conv,r.clk),'pct'],
   cpa:['CPA',r=>dv(r.cost,r.conv),'nt'],val:['轉換價值',r=>r.val,'nt'],roas:['ROAS',r=>dv(r.val,r.cost),'x'],
-  atc:['加入購物車',r=>r.atc,'int'],lead:['問卷',r=>r.lead,'int'],lcpa:['CPA',r=>dv(r.cost,r.lead),'nt'],
-  eng:['互動',r=>r.eng,'int'],er:['互動率',r=>dv(r.eng,r.imp),'pct'],cpe:['CPE',r=>dv(r.cost,r.eng),'nt2'],
-  croas:['ROAS（轉換廣告）',r=>dv(r.val,r.ccost),'x'],ccpa:['CPA（轉換廣告）',r=>dv(r.ccost,r.conv),'nt'],
-  other:['其他互動',r=>r.other,'int'],
-  allc:['所有轉換',r=>r.allc,'dec'],
-  nav:['導航',r=>r.nav,'int'],ncpa:['導航 CPA',r=>dv(r.cost,r.nav),'nt2'],nvr:['導航轉換率',r=>dv(r.nav,r.clk),'pct'],visit:['造訪網站',r=>r.visit,'int'],
+  atc:['加入購物車',r=>r.atc,'int'],
 };
-const KS=['clk','imp','cost','conv','val','atc','lead','eng','nav','visit','other','allc'];
+const KS=['clk','imp','cost','conv','val','atc'];
 const has=(rows,k)=>rows.some(r=>r[k]);
 const sum=rows=>{const o={};for(const k of KS)o[k]=rows.reduce((a,r)=>a+(r[k]||0),0);return o};
 const val=(k,r)=>M[k][1](r);const fmt=(k,v)=>(typeof v==="number"&&isNaN(v))?"–":F[M[k][2]](v);
@@ -224,13 +219,9 @@ if(D.line){
 }
 // ---------- Facebook ----------
 if(D.fb){
-  const COLS={'互動':['cost','imp','clk','ctr','cpc','eng','er','cpe'],'流量':['cost','imp','clk','ctr','cpc'],'轉換':['cost','imp','clk','ctr','cpc','atc','buy','val','roas','cpa'],'問卷':['cost','imp','clk','ctr','cpc','lead','lcpa'],};
-  const sec=(arr,t)=>arr.find(s=>s.type===t);
-  const types=['轉換','流量','互動','問卷'].filter(t=>sec(D.fb.sets,t));
-  const ov=types.map(t=>({name:t+'廣告',...sum(sec(D.fb.sets,t)?.rows||[])}));
-  const all=sum(D.fb.sets.flatMap(s=>s.rows));
-  const ovk=['cost','imp','clk','ctr','cpc'].concat(has(ov,'atc')?['atc','buy','cpa','val','roas']:[],has(ov,'eng')?['eng']:[],has(ov,'lead')?['lead']:[]);
-  $('#fb').innerHTML=kpis(ovk,()=>D.fb.sets.flatMap(s=>s.rows),['roas'])+types.filter(t=>sec(D.fb.sets,t)).map(t=>`<h2>${types.length>1?t+'・':''}廣告組合成效</h2>`+table([{k:'camp',label:'廣告活動',w:'10em'},{k:'set',label:'廣告組合',w:'9em'}],COLS[t],sec(D.fb.sets,t).rows,{group:true})).join('');
+  const COLS=['cost','imp','clk','ctr','cpc','atc','buy','val','roas','cpa'];
+  const rows=D.fb.sets.flatMap(s=>s.rows);
+  $('#fb').innerHTML=kpis(COLS,()=>rows,['roas'])+`<h2>廣告組合成效</h2>`+table([{k:'camp',label:'廣告活動',w:'10em'},{k:'set',label:'廣告組合',w:'9em'}],COLS,rows,{group:true});
 }
 // ---------- Criteo ----------
 if(D.criteo){
